@@ -3,17 +3,18 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {  
+  "scripts": {
     "test": "cucumber-js features/login. feature",
     "report": "ts-node generate-report.ts",
-    "test:report": "npm run.test && npm run report"},
+    "test:report": "npm run.test && npm run report"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
     "@cucumber/cucumber": "^12.9.0",
-    "@playwright/test": "^1.59.1",
+    "@playwright/test": "^1.61.1",
     "@types/node": "^25.6.2",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3"

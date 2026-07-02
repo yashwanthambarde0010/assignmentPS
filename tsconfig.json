@@ -4,7 +4,7 @@
     "module": "node16",
 	"moduleResolution": "node16",
     "strict": true,
-    "esModuleInterop": true
+    "esModuleInterop": true,
 	"target": "ESNext",
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
